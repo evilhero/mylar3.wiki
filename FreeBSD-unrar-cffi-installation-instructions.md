@@ -14,7 +14,8 @@ When doing the pip -r install requirements.txt, FBSD users will most likely rece
 5. **python setup.py build**
 6. **python setup.py install**
 
-to test:
-go into a command line python prompt:
+to test, go into a command line python prompt:
+
 **import unrar.cffi**
+
 (if it comes back with an error, it's not installed. If it just goes to the next line, it's installed).
