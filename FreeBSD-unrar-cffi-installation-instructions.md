@@ -1,4 +1,4 @@
-When doing the pip -r install requirements.txt, FBSD users will most likely receive an error pertaining to unrarsrc not being able to build and failing on unrar-cffi installation (or not being able to locate a package). Thanks to @btx and @ryusaksu for working thru this and testing it, this seems to be the work-thru:
+When doing the pip -r install requirements.txt, FBSD users will most likely receive an error pertaining to unrarsrc not being able to build and failing on unrar-cffi installation (or not being able to locate a package). Thanks to @btxgit and @ryusaku for working thru this and testing it, this seems to be the work-thru:
 
 1. Download the src file here: [most recent source of unrar-cffi](https://files.pythonhosted.org/packages/32/6b/5f6cffd8e30304d160933342214c097bb7dca9d52bd6cf14a1678b2ea0b9/unrar-cffi-0.1.0a5.tar.gz)
 
