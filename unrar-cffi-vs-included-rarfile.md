@@ -6,7 +6,7 @@ Due to this, we have removed the ```unrar-cffi``` and ```unrar``` installation f
 
 If you were able to install unrar-cffi and things are working, then you don't have to do anything. Mylar3 will still use the existing installation location as per normal and utilise any added benefits of unrar-cffi.
 
-If you want to try to use unrar-cffi, then you can simply do a ```pip install unrar-cffi``` after you've performed the pip installation of the requirements.txt. If the unrar-cffi fails during the compile/build during the pip installation, you can now choose to use the rarfile method and not try to fight thru the compilation problems.
+If you want to try to use unrar-cffi, then you can simply do a ```pip install unrar-cffi``` after you've performed the pip installation of the requirements.txt. If the unrar-cffi fails during the compile/build during the pip installation, you can now choose to use the rarfile method and not try to fight through the compilation problems.
 
 If you just don't want to be bothered using unrar-cffi due to any of the above issues - then you don't have to.
 
