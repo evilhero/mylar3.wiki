@@ -15,5 +15,5 @@ If you just don't want to be bothered using unrar-cffi due to any of the above i
 - if the unrar binary is in your PATH environment, you need not do anything else (ie. if you type ```unrar``` from a command line and get a response back) 
 - if the unrar is NOT in your PATH environment, you will need to tell Mylar3 where it is located. This is accomplished by: 
    - Starting Mylar3 and then stop it if you haven't done this already. 
-   - A .ComicTagger directory either in the root of the Mylar installation, or in the user that run's Mylar3 directory will be created.
+   - A .ComicTagger directory will be created, either in the root of the Mylar installation, or in the user that runs Mylar3's home directory.
    - You will need to edit the settings file therein and change the value of rar_exe_path to the FULL path to the unrar binary (ie. rar_exe_path = /usr/local/bin/unrar).
