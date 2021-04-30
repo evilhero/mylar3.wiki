@@ -1,6 +1,6 @@
 ## Helpful hints:
 - Ensure `Comic Location` is specified in the configuration (_Configuration --> Web Interface --> Comic Location_)
-  - Mylar auto-creates the Comic Series directories under the Comic Location. The directory is displayed on the Comic Detail page).
+  - Mylar auto-creates the comic series directories under the Comic Location. The directory is displayed on the Comic Detail page).
   - If you do not want directories to be created until there are issues present, set `create_folders = False` in the config.ini.
 - A search provider needs to be specified to perform any search-related functions
 - Enabling `Automatically Mark Upcoming Issues as Wanted` in settings will mark any **NEW** comic from the Pullist that is on your 'watchlist' as wanted
