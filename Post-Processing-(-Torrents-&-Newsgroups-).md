@@ -2,7 +2,7 @@
 It is imperative that you enable the post-processing option if you require post-processing (_Configuration --> Quality & Post-Processing --> Enable Post-Processing_)
 
 ### Newsgroups
-There are 2 ways to perform post-processing within Mylar, however you cannot use both options simultaneously. 
+There are 2 ways to perform post-processing within Mylar (CDH & ComicRN detailed [here](https://github.com/mylar3/mylar3/wiki/Post-Processing-(-CDH-or-ComicRN-))), however you cannot use both options simultaneously. 
 
 ### Torrents
 There is no completed processing for torrents. There are methods available however:
