@@ -17,3 +17,7 @@
 * [[Moving to a new filesystem]]
 * [[Folder and File formats]]
 * [[API Documentation]]
+
+---
+**Contributing**
+* [[Contributing]]
