@@ -7,7 +7,7 @@
 ---
 
 **Post-Processing**
-* [[Post Processing ( CDH or ComicRN )]]
+* [[CDH or ComicRN]]
 * [[Post Processing ( Torrents, Newsgroups and DDL )]]
 ---
 
