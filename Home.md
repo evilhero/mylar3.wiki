@@ -11,6 +11,6 @@
 **Troubleshooting**
 * [[Where Mylar gets the metadata from]]
 * [[Moving to a new filesystem]]
-* [[unrar cffi vs included rarfile]]
-* [[API Documentation]]
 * [[Folder and File formats]]
+* [[API Documentation]]
+
