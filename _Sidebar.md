@@ -1,5 +1,6 @@
 **Getting Started**
 * [[Installation Instructions]]
+* [[Usage]]
 * [[FAQ]]
 * [[Tips and Tricks]]
 * [[Upgrading from the evilhero version]]
