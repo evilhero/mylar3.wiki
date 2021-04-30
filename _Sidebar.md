@@ -1,8 +1,6 @@
 **Getting Started**
 * [[Installation Instructions]]
 * [[FAQ]]
-* [[Upgrading from evilhero/mylar]]
-* [[Tips and Tricks]]
 
 ---
 
