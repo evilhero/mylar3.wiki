@@ -8,7 +8,7 @@
 
 **Post-Processing**
 * [[Post Processing ( CDH or ComicRN )]]
-* [[Post Processing ( Torrents and Newsgroups )]]
+* [[Post Processing ( Torrents, Newsgroups and DDL )]]
 ---
 
 **Troubleshooting**
