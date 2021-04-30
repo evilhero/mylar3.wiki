@@ -27,16 +27,16 @@ The more information we have on the [wiki](https://github.com/mylar3/mylar/wiki)
 - Reach out to us on our [forums](https://forum.mylarcomics.com/), [discord](https://discord.gg/6UG94R7E8T), or [IRC](http://webchat.freenode.net/?channels=#mylar) if you have any questions
 
   ### Pull Requests ###
-  - Only make pull requests to the ```python3-dev```, **NEVER** _master_, if you make a PR to _master_ we'll comment, tell you "wrong branch", and close it
+  - **Only make pull requests against the `python3-dev` branch - never master!**
   - You're probably going to get some comments or questions from us, they will be to ensure consistency and maintainability
-  - Each PR should come from its own feature branch not the python3-dev branch in your fork, it should have a meaningful branch name (what is being added/fixed)
+  - Each PR should come from its own feature branch not the python3-dev branch in your fork, with a meaningful name (what is being added/fixed)
   - Make meaningful commits, squash them if necessary
   - Try to keep it to one feature/bug fix per pull request to keep things clean and easy to understand
 
 ## Assisting others with Mylar3 ##
 This one is pretty simple - we can't be everywhere to help out everyone with their problems related to Mylar3. We try our best, but we are not going to get them all. 
 
-Helping someone, whether it's on the forums, IRC, discord or even some other place that we don't monitor (ie. reddit), means that we can concentrate on other aspects of the program.
+Helping someone, whether it's on the [forums](https://forum.mylarcomics.com/), [discord](https://discord.gg/6UG94R7E8T), or [IRC](http://webchat.freenode.net/?channels=#mylar) or even some other place that we don't monitor (ie. reddit), means that we can concentrate on other aspects of the program.
 
 
 ## Financial donation ##
