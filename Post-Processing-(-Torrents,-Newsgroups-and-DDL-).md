@@ -5,7 +5,7 @@ It is imperative that you enable the post-processing option if you require post-
 When using DDL, post-processing will be initiated immediately upon successful completion. By default the items are downloaded to the cache directory location and removed after post-processing. However, if you wish to change the default directory location, specify the full directory location in the config.ini `ddl_location` field.
 
 ### Newsgroups
-There are 2 ways to perform post-processing within Mylar (CDH & ComicRN detailed [here](https://github.com/mylar3/mylar3/wiki/Post-Processing-(-CDH-or-ComicRN-))), however you cannot use both options simultaneously. 
+There are 2 ways to perform post-processing within Mylar (CDH & ComicRN detailed [here](https://github.com/mylar3/mylar3/wiki/-CDH-or-ComicRN-)), however you cannot use both options simultaneously. 
 
 ### Torrents
 There is no completed processing for torrents. There are methods available however:
