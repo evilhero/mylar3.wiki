@@ -6,7 +6,7 @@
 ---
 **Post-Processing**
 * [[CDH or ComicRN]]
-* [[Torrents, Newsgroups, and DDL]]
+* [[Torrents, Newsgroups and DDL]]
 ---
 **Troubleshooting**
 * [[Where Mylar gets the metadata from]]
