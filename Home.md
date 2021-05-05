@@ -16,7 +16,7 @@
 * [[API Documentation]]
 
 ### series.json ###
-* [[What is the series.json file]]
+* [[The series.json file]]
 * [[series.json schema]]
 * [[series.json examples]]
 
