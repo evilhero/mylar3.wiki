@@ -21,7 +21,9 @@
 
 **series.json**
 * [[The series.json file]]
-
+* [[series.json schema]]
+* [[series.json examples]]
 ---
+
 **Contributing**
 * [[Contributing]]
