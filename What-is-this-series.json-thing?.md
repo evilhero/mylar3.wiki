@@ -123,6 +123,7 @@ It can be generated (or updated) in one of 3 ways:
 ```
 
 ## Sample series.json 
+(all data generated using ComicVine)
 
 Example: Print series with Continuing Status
 ```
