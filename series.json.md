@@ -1,7 +1,9 @@
 ## What is this series.json?
 Metadata rules everything - but when it comes to series info it's harder for that information to get passed to individual issues transparently via the typical comicinfo.xml. 
 
-```series.json``` hopes to allow 3rd party applications to use the series metadata already gathered and calculated within Mylar in a easier method than polling the API.
+```series.json``` allows any outside application to use the series metadata already gathered and calculated within Mylar outside of the API.
+
+The ```series.json``` physical file resides in a given series' series directory within Mylar.
 
 ## Ok - so why do I need it?
 The main benefit in using the series.json file is that it is continually being updated by Mylar when anything series related changes on CV. 
