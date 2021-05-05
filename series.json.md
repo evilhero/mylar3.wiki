@@ -1,5 +1,5 @@
 ## What is this series.json?
-Metadata rules everything - but when it comes to series info it's harder for that information to get passed to individual issues transparently. 
+Metadata rules everything - but when it comes to series info it's harder for that information to get passed to individual issues transparently via the typical comicinfo.xml. 
 
 ```series.json``` hopes to allow 3rd party applications to use the series metadata already gathered and calculated within Mylar in a easier method than polling the API.
 
