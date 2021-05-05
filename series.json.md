@@ -74,11 +74,11 @@ It can be generated (or updated) in one of 3 ways:
      },
      "booktype": {
         "type": "string",
-        "description": "booktype of the series (```Print```, ```OneShot```, ```TPB```, ```GN```)"
+        "description": "booktype of the series (Print, OneShot, TPB or GN)"
      },
      "collects": {
-        "type": "string",
-        "description": "if the booktype is a TPB or GN - it may collect various single issues/series. This will list them here":
+        "type": "object",
+        "description": "TPB or GN may collect various single issues/series. This will list them here":
         "properties": {
           "series": {
             "type": "string",
@@ -104,7 +104,7 @@ It can be generated (or updated) in one of 3 ways:
      },
      "total_issues: {
         "type": "string",
-        "description": "total issues in the series up until the point in time that the series.json is generated"
+        "description": "total issues in the series up until this point in time"
      },
      "publication_run": {
         "type": "string",
@@ -112,7 +112,7 @@ It can be generated (or updated) in one of 3 ways:
      },
      "status": {
         "type": "string",
-        "description": "if the series is currently ```Continuing``` or if it has ```Ended```"
+        "description": "Either 'Continuing' or 'Ended'"
      }
    }
  }
