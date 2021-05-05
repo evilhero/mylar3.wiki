@@ -30,6 +30,7 @@ It can be generated (or updated) in one of 3 ways:
 - automated db Updater scheduled job running daily (where it checks to see if anything has changed on CV related to the series). 
 - on the series detail page by clicking directly on the series.json tag.
 
+## Other resources
 [[series.json schema]]
 
 [[series.json examples]]
