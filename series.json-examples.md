@@ -68,3 +68,5 @@ Example: Ended status with print booktype and volume present
    ]
 }
 ```
+
+(all examples are using data from ComicVine)
