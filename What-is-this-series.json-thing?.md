@@ -27,7 +27,7 @@ The colouring will then become **yellow** to indicate that the file has been gen
 ## How do I create it ?
 It can be generated (or updated) in one of 3 ways:
 - manually Refreshing the series
-- automated db Updater scheduled job running hourly (where it checks to see if anything has changed on CV related to the series). 
+- automated db Updater scheduled job running daily (where it checks to see if anything has changed on CV related to the series). 
 - on the series detail page by clicking directly on the series.json tag.
 
 ## series.json Schema
