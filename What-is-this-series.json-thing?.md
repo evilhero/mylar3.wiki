@@ -14,6 +14,8 @@ It will also update items dynamically as required (```total issues```, ```public
 Other applications that use it will not have to do any calculations or collating on their side, just to get the same numbers which might not be complete (readers that poll existing metadata don't know that there are 6 issues if you only have 1, if it has ended, the complete years when it was published, etc).
 
 ## Red, Yellow - what?
+On the series detail page for any given series you will see a series.json tag indicator on the right hand side within the Comic Details tab.
+
 **yellow**: a series.json file is present and detected within the series directory.
 
 **red**: a series.json file is not present within the series directory.
