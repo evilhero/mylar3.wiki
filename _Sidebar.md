@@ -12,6 +12,11 @@
 * [[Torrents, Newsgroups and DDL]]
 ---
 
+**Helping us to help you**
+* [[Debug logging]]
+* [[CarePackage]]
+---
+
 **Troubleshooting**
 * [[Where Mylar gets the metadata from]]
 * [[Moving to a new filesystem]]
