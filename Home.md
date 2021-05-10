@@ -15,7 +15,7 @@
 
 ### Troubleshooting ###
 * [[Where Mylar gets the metadata from]]
-* [[mismatched status]]
+* [[```mismatched``` status]]
 * [[Moving to a new filesystem]]
 * [[Folder and File formats]]
 * [[API Documentation]]
