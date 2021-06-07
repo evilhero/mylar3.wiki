@@ -15,7 +15,7 @@
        "description": "publisher name"
      },
      "imprint": {
-        "type": "string",
+        "type": ["string", "null"],
         "description": "name of imprint while under publisher"
      },
      "name": {
@@ -35,11 +35,11 @@
         "description": "description taken from Mylar (un-edited if it comes from CV) with no line breaks, carriage returns, etc"
      },
      "description_formatted": {
-        "type": "string",
+        "type": ["string", "null"],
         "description": "same as above, only contains line breaks, carriage returns, etc."
      },
      "volume": {
-        "type": "string",
+        "type": ["string", "null"],
         "description": volume of the series in relation to other titles (this is in the vX styling, NOT with year - ie. vXXXX)"
      },
      "booktype": {
@@ -47,7 +47,7 @@
         "description": "booktype of the series (Print, OneShot, TPB or GN)"
      },
      "collects": {
-        "type": "object",
+        "type": ["object", "null"],
         "description": "TPB or GN may collect various single issues/series. This will list them here":
         "properties": {
           "series": {
