@@ -101,3 +101,4 @@
 - changed ```year```, ```comicid```, ```volume``` to ```int``` type.
 - added ```age_rating``` to properties of ```metadata``` object.
 - added ```version``` properties to root of object.
+- correct some incorrect formatting of schema due to changes & being incorrect.
