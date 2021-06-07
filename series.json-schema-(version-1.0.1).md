@@ -53,6 +53,10 @@
           "type": "string",
           "description": "booktype of the series (Print, OneShot, TPB or GN)"
        },
+       "age_rating": {
+          "type": ["string", "null"]
+          "description": "age rating of the series as taken from within Mylar"
+       },
        "collects": {
           "type": ["object", "null"],
           "description": "TPB or GN may collect various single issues/series. This will list them here":
