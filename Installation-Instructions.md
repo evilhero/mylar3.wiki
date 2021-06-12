@@ -4,6 +4,6 @@
 - ComicVine API key (found [here](https://comicvine.gamespot.com/api/)) - program will have limited to no functionality without it
 
 ## Installation
-- run `pip3 install -r requirements.txt` to install all required dependencies not included. 
+- from the root of the mylar installation, run the following command `pip3 install -r requirements.txt` to install all required dependencies not included. 
 - Note Windows users may need to run `py -m pip install -r requirements.txt` if the above fails.
 - Prefer Docker? Take a look over [here](https://docs.linuxserver.io/images/docker-mylar3)! 
