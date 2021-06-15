@@ -1,36 +1,37 @@
-Available API endpoints:
+**Available API endpoints**
 
-'getIndex'
-'getComic'
-'getUpcoming'
-'getWanted'
-'getHistory'
-'getLogs'
-'getAPI'
-'clearLogs'
-'findComic'
-'addComic'
-'delComic'
-'pauseComic'
-'resumeComic'
-'refreshComic'
-'addIssue'
-'recheckFiles'
-'queueIssue'
-'unqueueIssue'
-'forceSearch'
-'forceProcess'
-'changeStatus'
-'getVersion'
-'checkGithub'
-'shutdown'
-'restart'
-'update'
-'getComicInfo'
-'getIssueInfo'
-'getArt'
-'downloadIssue'
-'downloadNZB'
-'getReadList'
-'getStoryArc'
-'addStoryArc'
+
+* [[getIndex]]
+* [[getComic]]
+* [[getUpcoming]]
+* [[getWanted]]
+* [[getHistory]]
+* [[getLogs]]
+* [[getAPI]]
+* [[clearLogs]]
+* [[findComic]]
+* [[addComic]]
+* [[delComic]]
+* [[pauseComic]]
+* [[resumeComic]]
+* [[refreshComic]]
+* [[addIssue]]
+* [[recheckFiles]]
+* [[queueIssue]]
+* [[unqueueIssue]]
+* [[forceSearch]]
+* [[forceProcess]]
+* [[changeStatus]]
+* [[getVersion]]
+* [[checkGithub]]
+* [[shutdown]]
+* [[restart]]
+* [[update]]
+* [[getComicInfo]]
+* [[getIssueInfo]]
+* [[getArt]]
+* [[downloadIssue]]
+* [[downloadNZB]]
+* [[getReadList]]
+* [[getStoryArc]]
+* [[addStoryArc]]
