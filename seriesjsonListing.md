@@ -36,6 +36,7 @@
  },
 }
 ```
+**example call**: `http://localhost:8090/api?cmd=seriesjsonListing&apikey=<apikey>`
 
 **example response**:
 
