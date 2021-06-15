@@ -37,3 +37,5 @@ _(documentation to follow...)_
 * [[getReadList]]
 * [[getStoryArc]]
 * [[addStoryArc]]
+* [[refreshSeriesjson]]
+* [[seriesjsonListing]]
