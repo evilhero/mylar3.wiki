@@ -1,6 +1,6 @@
 # [API] refreshSeriesjson
 
-**action**:  refresh / create the series.json files.
+**action**:  refresh / create the series.json files in a threaded background job.
 
 **restrictions**: argument provided will restrict the data-set.
 
@@ -10,3 +10,7 @@
     - ```missing```-> will perform _action_ on all series that do not currently have a series.json file.
     - ```all``` --> will perform _action_ on all series in the watchlist.
     - ```refresh-missing``` --> as per the ```missing``` value, but will refresh each series in order to make sure data is current.
+
+**response Type**: json
+
+**response**: As per [[seriesjsonListing]] API endpoint, with _missing_ either enabled or not depending on the value of _refresh_missing_
