@@ -1,5 +1,7 @@
 **Available API endpoints**
 
+_(documentation to follow...)_
+
 
 * [[getIndex]]
 * [[getComic]]
