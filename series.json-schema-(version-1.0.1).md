@@ -1,5 +1,5 @@
 
-```JSON
+```
 {
  "$id": "https://github.com/mylar3/series_schema.json",
  "$schema": "https://json-schema.org/draft/2020-12/schema",
