@@ -1,5 +1,5 @@
 
-```
+```JSON
 {
  "$id": "https://github.com/mylar3/series_schema.json",
  "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -54,12 +54,12 @@
           "description": "booktype of the series (Print, OneShot, TPB or GN)"
        },
        "age_rating": {
-          "type": ["string", "null"]
+          "type": ["string", "null"],
           "description": "age rating of the series as taken from within Mylar"
        },
        "collects": {
           "type": ["object", "null"],
-          "description": "TPB or GN may collect various single issues/series. This will list them here":
+          "description": "TPB or GN may collect various single issues/series. This will list them here"
           "properties": {
             "series": {
               "type": "string",
