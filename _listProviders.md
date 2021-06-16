@@ -98,7 +98,7 @@
     "newznabs": [
       {
         "name": "newznab site",
-        "host": "https://newznab.host.address,
+        "host": "https://newznab.host.address",
         "apikey": "newznab_site_apikey_here",
         "categories": null,
         "uid": "28191",
