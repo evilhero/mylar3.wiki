@@ -34,7 +34,38 @@ Example: TPB with collects values
          "description_formatted":"Trade paperback collecting Action Comics #0 & 703, Adventures of Superman #0 & 516, Steel #0 & 8, Superman: Man of Steel #0 & 37 and Superboy #0 & 8",
          "volume":null,
          "booktype":"TPB",
-         "collects":"[{\"series\": \"Action Comics\", \"comicid\": \"4050-18005\", \"issueid\": null, \"issues\": \" #0 & 703\"}, {\"series\": \"Adventures of Superman\", \"comicid\": \"4050-3778\", \"issueid\": null, \"issues\": \" #0 & 516\"}, {\"series\": \"Steel\", \"comicid\": \"4050-5260\", \"issueid\": null, \"issues\": \" #0 & 8\"}, {\"series\": \"Superman: Man of Steel\", \"comicid\": \"4050-4571\", \"issueid\": null, \"issues\": \" #0 & 37\"}, {\"series\": \"Superboy\", \"comicid\": \"4050-5261\", \"issueid\": null, \"issues\": \" #0 & 8\"}]",
+         "collects":[
+           {
+             "series": "Action Comics",
+             "comicid": "4050-18005", 
+             "issueid": null,
+             "issues": " #0 & 703"
+           },
+           {
+             "series": "Adventures of Superman",
+             "comicid": "4050-3778",
+             "issueid": null,
+             "issues": " #0 & 516"
+           },
+           {
+             "series": "Steel",
+             "comicid": "4050-5260",
+             "issueid": null,
+             "issues ": " #0 & 8"
+           },
+           {
+             "series": "Superman: Man of Steel",
+             "comicid": "4050-4571",
+             "issueid": null,
+             "issues": " #0 & 37"
+           },
+           {
+             "series": "Superboy",
+             "comicid": "4050-5261",
+             "issueid": null,
+             "issues": " #0 & 8"
+           }
+         ],
          "ComicImage":"https://comicvine1.cbsistatic.com/uploads/scale_large/6/67663/6477329-01.jpg",
          "total_issues":1,
          "publication_run":"June 2018 - June 2018",
