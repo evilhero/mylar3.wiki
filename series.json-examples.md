@@ -39,31 +39,31 @@ Example: TPB with collects values
              "series": "Action Comics",
              "comicid": "4050-18005", 
              "issueid": null,
-             "issues": " #0 & 703"
+             "issues": "#0 & 703"
            },
            {
              "series": "Adventures of Superman",
              "comicid": "4050-3778",
              "issueid": null,
-             "issues": " #0 & 516"
+             "issues": "#0 & 516"
            },
            {
              "series": "Steel",
              "comicid": "4050-5260",
              "issueid": null,
-             "issues ": " #0 & 8"
+             "issues ": "#0 & 8"
            },
            {
              "series": "Superman: Man of Steel",
              "comicid": "4050-4571",
              "issueid": null,
-             "issues": " #0 & 37"
+             "issues": "#0 & 37"
            },
            {
              "series": "Superboy",
              "comicid": "4050-5261",
              "issueid": null,
-             "issues": " #0 & 8"
+             "issues": "#0 & 8"
            }
          ],
          "ComicImage":"https://comicvine1.cbsistatic.com/uploads/scale_large/6/67663/6477329-01.jpg",
