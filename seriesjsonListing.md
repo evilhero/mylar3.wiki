@@ -12,7 +12,6 @@
 **response Schema**:
 ```
 {
- "$id": "https://github.com/mylar3/seriesjson_listing_schema.json",
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "title": "seriesjsonListing",
  "type": "object",
@@ -40,4 +39,26 @@
 
 **example response**:
 
-`{"success": true, "data": [{"ComicID": "3727", "ComicLocation": "/comics/Superhero_Name-(2012)"}, {"ComicID": "63681", "ComicLocation": "/comics/Bigger_Supehero_Name-(2013)"}, {"ComicID": "83922", "ComicLocation": "/Comics/Shorty-(2012)"}, {"ComicID": "37781", "ComicLocation": "/Comics/Faith-(2021)"}]}`
+```JSON
+{
+ "success": true, 
+ "data": [
+   {
+     "ComicID": "3727", 
+     "ComicLocation": "/comics/Superhero_Name-(2012)"
+   },
+   {
+     "ComicID": "63681",
+     "ComicLocation": "/comics/Bigger_Supehero_Name-(2013)"
+   },
+   {
+     "ComicID": "83922",
+     "ComicLocation": "/Comics/Shorty-(2012)"
+   },
+   {
+     "ComicID": "37781",
+     "ComicLocation": "/Comics/Faith-(2021)"
+   }
+ ]
+}
+```
