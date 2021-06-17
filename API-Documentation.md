@@ -1,8 +1,10 @@
 **Available API endpoints**
 
+```http://localhost:8090/api?``` is considered to be the initial part of the url followed by the API endpoint.
+
+_(where localhost and the port are interchangeable with an individual's local system)_
+
 _(documentation to follow...)_
-
-
 * [[getIndex]]
 * [[getComic]]
 * [[getUpcoming]]
