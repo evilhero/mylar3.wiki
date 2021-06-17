@@ -2,7 +2,7 @@
 
 **action**:  will change any provided values for an existing provider (```name```).
 
-**restrictions**: _Optional_ arguments do not need to part of the call
+**restrictions**: _Optional_ arguments do not need to part of the call but one _must_ be provided.
 
 **arguments (_required_)**: 
 - ```providertype``` --> ```newznab``` or ```torznab```
