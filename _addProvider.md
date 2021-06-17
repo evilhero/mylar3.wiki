@@ -1,6 +1,6 @@
 # [API] addProvider
 
-**action**:  will add a provider into the provider list.
+**action**:  will add a provider (```name```) into the provider list.
 
 **restrictions**: ```providertype```, ```name```, ```host``` and ```apikey``` are required arguements. Others are optional.
 
