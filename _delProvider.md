@@ -1,6 +1,6 @@
 # [API] delProvider
 
-**action**:  will delete the specified provider from the provider list.
+**action**:  will delete the specified provider (```name```) from the provider list.
 
 **restrictions**: ```providertype```, ```name``` are both required arguements
 
