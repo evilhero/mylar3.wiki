@@ -17,4 +17,4 @@
 - As per [[seriesjsonListing]] API endpoint, with _missing_ either enabled or not depending on the value of _refresh_missing_
 - The ```success``` field in response json is the success of the seriesjsonListing endpoint, since the background job is threaded.
 
-**example call**: `http://localhost:8090/api?cmd=refresSeriesjson&comicid=missing&apikey=<apikey>`
+**example call**: `http://localhost:8090/api?cmd=refreshSeriesjson&comicid=missing&apikey=<apikey>`
