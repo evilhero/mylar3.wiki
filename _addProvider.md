@@ -24,7 +24,7 @@
 ```JSON
 {
   "success": true,
-  "data": "Successfully added newznab provider MySite"
+  "data": "Successfully added newznab provider MySite to the provider list"
 }
 ```
 
