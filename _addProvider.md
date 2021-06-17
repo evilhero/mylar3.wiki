@@ -2,14 +2,16 @@
 
 **action**:  will add a provider (```name```) into the provider list.
 
-**restrictions**: ```providertype```, ```name```, ```host``` and ```apikey``` are required arguements. Others are optional.
+**restrictions**: _Optional_ arguments do not need to part of the call
 
-**arguments allowed**: 
-- ```providertype``` _(required)_  --> ```newznab``` or ```torznab```
-- ```name``` _(required)_
-- ```host``` _(required)_
-- ```apikey``` _(required)_
-- ```uid``` --> is only required for rss utilisation on some indexers. Can be left blank usually.
+**arguments (_required_)**: 
+- ```providertype``` --> ```newznab``` or ```torznab```
+- ```name``` 
+- ```host``` 
+- ```apikey```
+
+**arguments (_optional_)**:
+- ```uid``` --> is only required for rss utilisation on some indexers.
 - ```categories``` --> default is ```7030``` for comics. If requiring multiple categories can be separated by commas.
 - ```enabled``` --> default is ```false```. Acceptable values are: ```true```, ```false``` (as per example call, can also be ```enabled``` or ```disabled```)
 
