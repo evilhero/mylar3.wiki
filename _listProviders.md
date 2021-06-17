@@ -108,7 +108,7 @@
         "name": "testingnewznab",
         "host": "https://testing.com",
         "apikey": "testingthiswitharandomkey",
-        "categories": "#7030",
+        "categories": "7030",
         "uid": "",
         "enabled": false,
        }
