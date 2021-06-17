@@ -1,6 +1,6 @@
 **Available API endpoints**
 
-```http://localhost:8090/api?``` is considered to be the initial part of the url followed by the API endpoint.
+```http://localhost:8090/api?``` is considered to be the initial part of the url followed by the API endpoint if not indicated.
 
 _(where localhost and the port are interchangeable with an individual's local system)_
 
