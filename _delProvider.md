@@ -4,9 +4,9 @@
 
 **restrictions**: ```providertype```, ```name``` are both required arguements
 
-**arguments allowed**: 
-- ```providertype``` _(required)_  --> ```newznab``` or ```torznab```
-- ```name``` _(required)_
+**arguments (_required_)**: 
+- ```providertype``` --> ```newznab``` or ```torznab```
+- ```name```
 
 **response Type**: json
 
