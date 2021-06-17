@@ -39,3 +39,7 @@ _(documentation to follow...)_
 * [[addStoryArc]]
 * [[refreshSeriesjson]]
 * [[seriesjsonListing]]
+* [[listProviders]]
+* [[addProvider]]
+* [[delProvider]]
+* [[changeProvider]]
