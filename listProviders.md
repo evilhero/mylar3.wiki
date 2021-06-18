@@ -8,7 +8,7 @@
 
 **response Type**: json
 
-**example call**: `http://localhost:8090/api?cmd=seriesjsonListing&apikey=<apikey>`
+**example call**: `http://localhost:8090/api?cmd=listProviders&apikey=<apikey>`
 
 **example response**:
 
@@ -53,5 +53,3 @@
  }
 }
 ```
-
-**example call**: `http://localhost:8090/api?cmd=listProviders&apikey=<apikey>`
