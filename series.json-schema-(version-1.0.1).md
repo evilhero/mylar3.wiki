@@ -58,7 +58,7 @@
           "description": "age rating of the series as taken from within Mylar"
        },
        "collects": {
-          "type": ["object", "null"],
+          "type": ["array", "null"],
           "description": "TPB or GN may collect various single issues/series. This will list them here"
           "properties": {
             "series": {
