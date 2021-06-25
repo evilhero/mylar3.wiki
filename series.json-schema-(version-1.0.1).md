@@ -47,7 +47,7 @@
        },
        "volume": {
           "type": ["int", "null"],
-          "description": volume of the series in relation to other titles (this is in the vX styling, NOT with year - ie. vXXXX)"
+          "description": volume of the series in relation to other titles (this can be either numerical or the series year)"
        },
        "booktype": {
           "type": "string",
