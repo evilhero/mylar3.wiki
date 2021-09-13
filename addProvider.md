@@ -26,7 +26,7 @@
 ```JSON
 {
   "success": true,
-  "data": "Successfully added newznab provider MySite to the provider list"
+  "data": "Successfully added newznab provider MySite to the provider list [prov_id: 6]"
 }
 ```
 
