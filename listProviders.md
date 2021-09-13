@@ -42,7 +42,7 @@
         "host": "http://yourhost:9117/api/v2.0/indexers/torznab_site/results/torznab/",
         "apikey": "random_api_key_here",
         "categories": "7000,100027",
-        "enabled": true
+        "enabled": true,
         "id": 3
       },
       {
@@ -50,7 +50,7 @@
         "host": "http://yourhost:9117/api/v2.0/indexers/sometracker/results/torznab/", 
         "apikey": "random_api_key_here",
         "categories": "100055",
-        "enabled": false
+        "enabled": false,
         "id": 5
       }
     ],
