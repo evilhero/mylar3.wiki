@@ -24,6 +24,7 @@
         "categories": null,
         "uid": "28191",
         "enabled": true,
+        "id": 2
       },
       {
         "name": "testingnewznab",
@@ -32,6 +33,7 @@
         "categories": "7030",
         "uid": "",
         "enabled": false,
+        "id": 4
        }
     ],
     "torznabs": [
@@ -41,6 +43,7 @@
         "apikey": "random_api_key_here",
         "categories": "7000,100027",
         "enabled": true
+        "id": 3
       },
       {
         "name": "some tracker",
@@ -48,6 +51,7 @@
         "apikey": "random_api_key_here",
         "categories": "100055",
         "enabled": false
+        "id": 5
       }
     ],
  }
