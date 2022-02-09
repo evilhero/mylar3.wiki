@@ -1,5 +1,5 @@
 ## Requirements
-- At least Python version 3.8.1 - most heavily tested with 3.9.4 (2.x is not supported)
+- At least Python version 3.7.5, preferably 3.8.1+ - most heavily tested with 3.9.4 (2.x is not supported)
 - Unrar (linux/MacOS) or winRaR (windows) are required for ComicTagger integration to work. If Unrar/winRaR is not in the system path, the full path to the binary must be specified in the `rar_exe_path` field in **.ComicTagger/settings** located in either the root of Mylar or the user's home directory.
 - ComicVine API key (found [here](https://comicvine.gamespot.com/api/)) - program will have limited to no functionality without it
 
@@ -40,7 +40,7 @@ Set the **ComicVine (CV) API Key** on the _2nd_ tab of the _Configuration page_ 
 
 Just beneath that is the **Comic Location** field. This is the location where you want Mylar to start storing comics (ie. the root) - when adding series, post-processing issues, metatagging, renaming, etc this location is where Mylar will both look and send files (unless changed). Directories will be created beneath the path specified, in the format that is specified (this is called Folder Format and is on the Advanced Settings tab of the Configuration).
 
-In order for Mylar to properly manage everything beneath this folder - it has to have complete access to the folder/sub-folders. In Linux terms, that's a ``7`` on the octet scale depending on if the user running mylar is the owner of the folder, or is part of the group. Windows permissions should be the typical +rwx.
+In order for Mylar to properly manage everything beneath this folder - it has to have complete access to the folder/sub-folders. In Linux terms, that's a ``7`` on the octet scale depending on if the user running mylar is the owner of the folder, or is part of the group. Windows permissions should be the typical ``+rwx``.
 
 If you set your Comic Location path to a remote location (ie. not on the same physical machine as Mylar), even if it's within your internal LAN, you need to ensure that the **Enforce Permissions** option is Disabled (Configuration tab / Web Interface). While some users can enable this and not have any problems due to their mounting setup, the vast majority of users using remote mounts will encounter problems creating directories, moving files, etc if this is enabled. Disabling it just means that your OS will handle the permissions which are usually enforced from the parent directory.
 
