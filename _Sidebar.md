@@ -4,7 +4,7 @@
 * [[FAQ]]
 * [[Tips and Tricks]]
 * [[Upgrading from the evilhero version]]
-
+* [[Mylar as a service (Windows)]]
 ---
 
 **Post-Processing**
