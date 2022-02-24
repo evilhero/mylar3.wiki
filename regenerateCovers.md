@@ -1,10 +1,12 @@
 # [API] regenerateCovers
 
-**action**: regenerate the image covers for series in the wachlist in a threaded background job.
+**action**: regenerate the image covers for series in the watchlist in a single-threaded background job.
 
-**restrictions**: argument provided will restrict the data-set.
+**restrictions**: 
+* 4 second pause between each individual image retrieval to try not to hammer CV with requests.
+* argument provided will restrict the data-set.
 
-**arguments required**
+**argument required**
 
 * ``id`` --> _(only one may be chosen)_:
 
