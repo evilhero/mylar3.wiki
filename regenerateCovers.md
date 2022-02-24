@@ -1,0 +1,50 @@
+# [API] regenerateCovers
+
+**action**: regenerate the image covers for series in the wachlist in a threaded background job.
+
+**restrictions**: argument provided will restrict the data-set.
+
+**arguments required**
+
+* ``id`` --> _(only one may be chosen)_:
+
+  * A specific comicid _(not 4050-XXXXXX, but just XXXXXX)_
+
+  * in list format _**[ (XXXXX, XXXXX, XXXXX) ]**_
+
+  *  ``missing`` --> will perform action on all series that do not currently have a cover image file.
+
+  *  ``all`` --> will perform action on all series in the watchlist.
+
+response Type: json
+
+**example calls (with responses):**
+
+`http://localhost:8090/api?cmd=regenerateCovers&comicid=missing&apikey=<apikey>`
+```JSON
+ {
+  "success": true, 
+  "data": "RegenerateCovers successfully submitted for 55 series."
+ }
+```
+`http://localhost:8090/api?cmd=regenerateCovers&comicid=all&apikey=<apikey>`
+```JSON
+{
+ "success": true, 
+ "data": "RegenerateCovers successfully submitted for 1064 series."
+}
+```
+`http://localhost:8090/api?cmd=regenerateCovers&comicid=38911&apikey=<apikey>`
+```JSON
+{
+ "success": true, 
+ "data": "RegenerateCovers successfully submitted for 1 series."
+}
+```
+`http://localhost:8090/api?cmd=regenerateCovers&comicid=[(38911,38912,47182,83891,112191)]&apikey=<apikey>`
+```JSON
+{
+ "success": true, 
+ "data": "RegenerateCovers successfully submitted for 5 series."
+}
+```
