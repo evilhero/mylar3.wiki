@@ -39,6 +39,7 @@ _(documentation to follow...)_
 * [[getReadList]]
 * [[getStoryArc]]
 * [[addStoryArc]]
+* [[regenerateCovers]]
 * [[refreshSeriesjson]]
 * [[seriesjsonListing]]
 * [[listProviders]]
