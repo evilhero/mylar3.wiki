@@ -1,7 +1,7 @@
 # [API] changeStatus
 
 **action**: Change the status of a specific series, or all series from one status to another.
-
+               (note that if annual integration is enabled this will also affect annuals)
 **restrictions**: 
 * action will be restricted based on options used.
 
